@@ -7,6 +7,6 @@ Este gestor es una aplicación anexa al __preatendedor__, que se utiliza para ma
 
 
 ## Autor: ✒️
-* [Alejandro G. Vera](https://linkedin.com/in/alejandro-gonzalo-vera/)
+* [Alejandro G. Vera](https://elrinconsecretodelhacker.blogspot.com/)
 <br/></br>
 # Enjoy!
